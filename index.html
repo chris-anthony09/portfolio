@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Website</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet"/>
+</head>
+<body>
+
+<header class="header">
+  <a href="#home" class="logo">
+    Chris <span>Anthony</span>
+  </a>
+
+  <i class="bx bx-menu" id="menu-icon"></i>
+
+  <nav class="navbar">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact"></a>
+  </nav>
+
+<a href="#contact" class="gradient-btn">Contact Me</a>
+
+</header>
+
+<section class="home" id="home">
+  <div class="home-content">
+    <h1>Hi, It's <span>Anthony</span></h1>
+    <h3>I'm a <span>Web Developer</span></h3>
+
+    <p>
+      Motivated and detail-oriented aspiring Web Developer with basic knowledge of front-end and back-end web technologies.
+    </p>
+
+    <div class="social-icons">
+      <a href="https://github.com/chris-anthony09" target="_blank"><i class="bx bxl-github"></i></a>
+      <a href="https://www.linkedin.com/in/chris-anthony-mabao-aa747a39b/" target="_blank"><i class="bx bxl-linkedin-square"></i></a>
+      <a href="https://www.instagram.com/chris_pchicken_/" target="_blank"><i class="bx bxl-instagram-alt"></i></a>
+      <a href="https://www.facebook.com/chris.anthony009" target="_blank"><i class="bx bxl-facebook"></i></a>
+    </div>
+
+    
+  </div>
+
+  <div class="home-img">
+    <img src="pic1.JPG" alt="Profile Image">
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="about-img">
+    <img src="pic2.jpg" alt="">
+  </div>
+
+  <div class="about-content">
+    <h2>About <span>Me</span></h2>
+    <p>
+      Motivated college student with foundational knowledge of front-end and back-end web development technologies. Seeking a web development internship to apply my skills, gain hands-on experience, and contribute to creating functional and user-friendly websites.
+    </p>
+    <a href="#" class="btn">Read More</a>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <h2 class="heading">Services (Coming soon😆🤭)</h2>
+
+  <div class="services-container">
+    <div class="service-box">
+      <div class="service-info">
+        <i class="bx bxl-figma"></i>
+        <h4>UI/UX Design</h4>
+        <p>Designing clean and user-friendly interfaces.</p>
+      </div>
+    </div>
+
+    <div class="service-box">
+      <div class="service-info">
+        <i class="bx bx-code"></i>
+        <h4>Backend Development</h4>
+        <p>Building functional server-side applications.</p>
+      </div>
+    </div>
+
+    <div class="service-box">
+      <div class="service-info">
+        <i class="bx bx-code-curly"></i>
+        <h4>Frontend Development</h4>
+        <p>Creating responsive and interactive websites.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="projects" id="projects">
+  <h2 class="heading">Projects</h2>
+
+  <div class="projects-box">
+    <div class="project-card">
+      <img src="capstone.PNG" alt="">
+      <h3>Capstone</h3>
+      <p>Developed a web-based logistics and inventory management system for a multi-branch gadget company, featuring automated delivery processes, real-time tracking and inventory monitoring, role-based access control, analytical dashboards for decision-making, and a companion mobile app for real-time delivery management</p>
+      <a href="https://mzecapstone.netlify.app/?fbclid=IwY2xjawPQSnlleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA80Mzc2MjYzMTY5NzM3ODgAAR7wzylo3EzUiuHVffUeM-Bvz3lRnlDpuyesM7VSfUlyAYYpuO0Qjc4CZQD2gA_aem_q6qCcAyFgjB5echOXVTcsw" target="_blank" class="btn">Review Project</a>
+    </div>
+
+    <div class="project-card">
+      <img src="resumind.PNG" alt="">
+      <h3>Resumind</h3>
+      <p>AI-powered Resume Analyzer with React, React Router, and Puter.js! Create job listings, upload candidate resumes, and use AI to automatically evaluate and match resumes to job requirements.</p>
+      <a href="https://ai-resume-analyzer-pearl-five.vercel.app/auth?next=/" target="_blank" class="btn">Review Project</a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2 class="heading">Contact <span>Me</span></h2>
+
+  <!-- SUCCESS ALERT -->
+  <div id="success-alert" class="success-alert">
+    ✅ Message sent successfully!
+  </div>
+
+  <form id="contact-form" action="https://formspree.io/f/xvzzpnye" method="POST">
+
+    <div class="input-groups">
+      <div class="input-box">
+        <input type="text" name="name" placeholder="Full Name" required>
+        <input type="email" name="email" placeholder="Email" required>
+      </div>
+
+      <div class="input-box">
+        <input type="number" name="phone" placeholder="Phone Number">
+        <input type="text" name="subject" placeholder="Subject">
+      </div>
+    </div>
+
+    <div class="input-groups-2">
+      <textarea name="message" placeholder="Your Message" cols="30" rows="10" required></textarea>
+      <input type="submit" value="Send Message" class="btn">
+    </div>
+
+  </form>
+</section>
+
+<footer class="footer">
+  <div class="social-icons">
+    <a href="https://github.com/chris-anthony09" target="_blank"><i class="bx bxl-github"></i></a>
+    <a href="https://www.linkedin.com/in/chris-anthony-mabao-aa747a39b/" target="_blank"><i class="bx bxl-linkedin-square"></i></a>
+    <a href="https://www.instagram.com/chris_pchicken_/" target="_blank"><i class="bx bxl-instagram-alt"></i></a>
+    <a href="https://www.facebook.com/chris.anthony009" target="_blank"><i class="bx bxl-facebook"></i></a>
+  </div>
+
+  <p class="copyright">
+    &copy; Chris Anthony. All rights reserved.
+  </p>
+</footer>
+
+<!-- ABOUT MODAL -->
+<div class="about-modal" id="aboutModal">
+  <div class="about-modal-content">
+    <span class="close-modal" id="closeModal">&times;</span>
+
+    <h2>More <span>About Me</span></h2>
+
+    <p>
+      Hello, my name is Chris Anthony Mabao. I am a 23-year-old BS Information Systems student at Makati Science Technological Institute of the Philippines. I am currently looking for a web development internship. I have basic knowledge in web development, and while I am still developing my skills, I am highly motivated to learn more and improve. I am passionate about the technology industry, and even though I may not be highly skilled yet, I am committed to working hard, gaining experience, and continuously improving to excel in this profession. Aside from my academic interests, I enjoy playing online games and playing basketball, which help me relax and maintain a balanced lifestyle.
+    </p>
+
+    <div class="modal-gallery">
+      <img src="pic3.jpg" alt="">
+      <img src="pic4.jpg" alt="">
+      <img src="pic5.jpg" alt="">
+    </div>
+
+    <p>
+      Technical Skills:
+      <br>Front-End: HTML, CSS, Basic
+      <br>Back-End (Basic): PHP / Node.js
+      <br>Tools: Git, GitHub, Visual Studio
+      <br>Other: Basic responsive web design
+    </p>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
